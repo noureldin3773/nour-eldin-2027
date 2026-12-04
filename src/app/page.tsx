@@ -27,7 +27,7 @@ export default function Home() {
             Download CV
           </a>
           <a
-            href="https://www.linkedin.com/in/nour-eldin-a-526685145/"
+            href="https://www.linkedin.com/in/noureldinabbas/"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg border border-neutral-800 px-4 py-2.5 font-medium text-neutral-200 transition hover:border-neutral-600 hover:bg-neutral-900"
